@@ -1,0 +1,41 @@
+{
+  "facts": {
+    "water freezes at zero degrees": "water freezes at zero degrees"
+  },
+  "answers": {
+    "how is na": "\"Na Na Na (Na Na Na Na Na Na Na Na Na)\" is a song by American rock band My Chemical Romance from their fourth studio album, Danger Days: The True Lives of the Fabulous Killjoys (2010). \"Na Na Na\" is a pop, pop-punk, punk rock, stadium rock, garage rock, and glam rock song conceived when Gerard Way was inspired to write music about a group of rebels he had previously created called the Killjoys. The song was written by Bob Bryar, Frank Iero, Ray Toro, Gerard Way, and Mikey Way, and was produced by the group alongside Rob Cavallo.",
+    "i need a girlfriend": "A girlfriend is a woman who is a friend, acquaintance or partner to the speaker, usually a female companion with whom one is platonically, romantically, or sexually involved. In a romantic context, this normally signifies a committed relationship where the individuals are not married. Other titles, for example \"wife\", usually signify that the individuals are legally married.",
+    "is a relationship valid without": "In logic, specifically in deductive reasoning, an argument is valid if and only if it takes a form that makes it impossible for the premises to be true and the conclusion nevertheless to be false. It is not required for a valid argument to have premises that are actually true, but to have premises that, if they were true, would guarantee the truth of the argument's conclusion. Valid arguments must be clearly expressed by means of sentences called well-formed formulas (also called wffs or simply formulas).",
+    "lets do mathematics 1  1 is equal to": "0.999... is a repeating decimal that represents the number 1. The three dots represent an infinite list of \"9\" digits.",
+    "its more its": "\"It's My Party\" is the debut song recorded by American singer Lesley Gore on her debut studio album I'll Cry If I Want To (1963). It was released as her debut single on April 5, 1963, by Mercury Records. The song was written by Herb Wiener, John Gluck Jr.",
+    "hello": "Hello. How can I help you?",
+    "remember that water freezes at zero degrees": "I have learned that and will remember it.",
+    "what freezes at zero degrees": "Thermodynamic temperature, also known as absolute temperature, is a physical quantity that measures temperature starting from absolute zero, the point at which particles have minimal thermal motion. Thermodynamic temperature is typically expressed using the Kelvin scale, on which the unit of measurement is the kelvin (unit symbol: K)."
+  },
+  "history": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello. How can I help you?"
+    },
+    {
+      "role": "user",
+      "content": "remember that water freezes at zero degrees"
+    },
+    {
+      "role": "assistant",
+      "content": "I have learned that and will remember it."
+    },
+    {
+      "role": "user",
+      "content": "what freezes at zero degrees"
+    },
+    {
+      "role": "assistant",
+      "content": "Thermodynamic temperature, also known as absolute temperature, is a physical quantity that measures temperature starting from absolute zero, the point at which particles have minimal thermal motion. Thermodynamic temperature is typically expressed using the Kelvin scale, on which the unit of measurement is the kelvin (unit symbol: K)."
+    }
+  ]
+}
